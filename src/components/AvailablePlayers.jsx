@@ -23,7 +23,9 @@ export default function AvailablePlayers({ playersPromise }) {
             <div className="flex justify-between mt-4 border-b-1 border-gray-400 pb-4">
               <div className="flex items-center">
                 <img className="h-7" src={flagImg} alt="flag" />
-                <span className="ml-2">{player.player_country}</span>
+                <span className="ml-2 font-semibold">
+                  {player.player_country}
+                </span>
               </div>
               <button className="btn">{player.playing_role}</button>
             </div>
